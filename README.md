@@ -341,4 +341,5 @@ This project is licensed under the MIT License.
 
 ---
 
-> **Disclaimer:** This project is developed for educational and portfolio purposes. It demonstrates healthcare workflow management and AI-assisted concepts and should not be used as a production medical system without appropriate security, compliance, and backend infrastructure.
+> **Disclaimer:** This project is developed for educational and portfolio purposes. It demonstrates healthcare workflow management and AI-assisted concepts and should not be used as a production medical system without appropriate security, compliance, and backend infrastructure.<img width="1507" height="704" alt="image" src="https://github.com/user-attachments/assets/49c556fb-9918-46e4-a7d5-964abda13dc9" />
+
